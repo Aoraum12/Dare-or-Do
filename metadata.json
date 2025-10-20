@@ -1,0 +1,5 @@
+{
+  "name": "จับได้ให้ทำ (Dare or Do)",
+  "description": "A fun multiplayer party game where players draw cards with commands. Succeed and score a point, or fail and face a penalty challenge. The game continues until players decide to end it, revealing the final winner with a celebratory animation.",
+  "requestFramePermissions": []
+}
